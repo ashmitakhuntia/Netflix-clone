@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("assets/netflix-background-image.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 90vh;
+    position: relative;
+}
+
+.main .box {
+    height: 90vh;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+}
+
+nav img {
+    color: rgb(255, 0, 0);
+    width: 138px;
+    position: relative;
+    z-index: 1;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    font-family: lato;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    text-align: center;
+    gap: 30px;
+    padding: 0 23px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: 1000;
+    font-size: 60px;
+    flex-wrap: wrap;
+    width: 510px;
+
+}
+
+.hero> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.hero> :nth-child(3) {
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.separation {
+    height: 8px;
+    background-color: rgb(117, 4, 4);
+}
+
+.btn {
+    padding: 6px 20px;
+    background-color: rgba(19, 18, 18, 0.56);
+    color: white;
+    cursor: pointer;
+    border: 1px solid rgb(67, 66, 66);
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 12px 35px 12px 19px;
+    font-size: 27px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    padding: 6px 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+}
+
+.main input {
+    padding: 17px 150px 17px 16px;
+    background: rgba(23, 23, 23, 0.5);
+    color: white;
+    font-size: 17px;
+    border-radius: 3px;
+    border: 1px solid rgb(154, 152, 152);
+    cursor: pointer;
+}
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    color: white;
+    padding: 50px 50px 50px 50px;
+}
+.secImg{
+    position: relative;
+    top: 0;
+}
+.secImg img{
+    width: 30vw;
+    position: relative;
+}
+.secImg-2 img{
+    width: 15vw;
+position: relative;
+}
+.secImg-3 img{
+    width: 15vw;
+position: relative;
+}
+.secImg video{
+    position: absolute;
+    top: 10px;
+    left: 100px;
+    width: 120px;
+}
+section.first > div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 50px;
+}
+section.first > div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+}
+section.first > div :nth-child(2){
+    font-size: 18px;
+    font-weight: bold;
+}
+.faq h2{
+    text-align: center;
+    font-size: 38px;
+}
+.faq{
+    background-color: black;
+    color: white;
+    font-family: lato;
+    padding: 38px;
+}
+.faqbox{
+    display: flex;
+    background-color: rgb(60, 59, 59);
+    color: white;
+    padding: 15px;
+    font-size: 22px;
+    max-width: 40vw;
+    margin: 25px auto;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+.faqbox:hover{
+    background-color: rgb(189, 127, 189);
+}
+footer{
+    color: white;
+}
+footer span{
+    max-width: 60vw;
+    margin: auto;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: aliceblue;
+    
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+}
