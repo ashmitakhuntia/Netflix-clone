@@ -1,0 +1,1 @@
+I built a Netflix clone using only HTML and CSS. I focused on creating a responsive layout, navigation bar, banner section, and movie thumbnails. Using Flexbox and Grid, I made the design mobile-friendly. This project improved my frontend skills without using any JavaScript.
